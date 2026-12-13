@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+cnn_image_classifier.keras
+outputs/
+.keras/
